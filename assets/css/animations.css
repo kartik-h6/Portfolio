@@ -66,3 +66,34 @@ html:not([data-reveal-ready]) .reveal { animation: reveal-failsafe 0s 2s forward
     transition-duration: .001ms !important;
   }
 }
+
+
+/* ==========================================================================
+   Sunset scroll
+   A warm wash that rises as the page is scrolled. The warmth is the complement
+   of the cyan accent, so it harmonises rather than fights the palette, and it
+   is an opacity animation on one fixed layer — compositor work, not paint, so
+   it holds 60fps. Browsers without scroll-driven animations simply never see
+   it, because the base opacity is 0.
+   ========================================================================== */
+.sunset {
+  position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(120vw 62vh at 50% 122%, rgba(251, 146, 60, .22), transparent 64%),
+    radial-gradient(96vw 48vh at 14% 108%, rgba(244, 114, 182, .13), transparent 62%),
+    radial-gradient(80vw 44vh at 86% 104%, rgba(99, 102, 241, .16), transparent 60%);
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-perf="high"] .sunset {
+    animation: sunset-rise linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+
+@keyframes sunset-rise {
+  from { opacity: 0; }
+  60%  { opacity: .38; }
+  to   { opacity: .62; }
+}

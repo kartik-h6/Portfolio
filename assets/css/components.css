@@ -6,11 +6,26 @@
 /* --------------------------------------------------------------------------
    Header + navigation
    -------------------------------------------------------------------------- */
+/* Liquid glass. The header refracts what scrolls beneath it: a deep blur, a
+   saturation lift so colour bleeds through, and a specular highlight along the
+   top edge that reads as the glass's rim. It is frosted glass, not optical
+   refraction — bending a backdrop optically needs WebGL and would not hold 60fps
+   on a phone. Solid fallback below for devices that cannot afford it. */
 .site-header {
   position: sticky; top: 0; z-index: 60;
   border-bottom: 1px solid var(--line);
-  background: color-mix(in srgb, var(--bg) 82%, transparent);
-  backdrop-filter: blur(14px) saturate(140%);
+  background: color-mix(in srgb, var(--bg) 58%, transparent);
+  -webkit-backdrop-filter: blur(22px) saturate(180%) brightness(1.05);
+  backdrop-filter: blur(22px) saturate(180%) brightness(1.05);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .10), 0 6px 24px -18px rgba(0, 0, 0, .9);
+}
+
+/* Slow devices: no backdrop filter, no shadow, just the surface. */
+[data-perf="low"] .site-header {
+  background: var(--bg);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
 }
 .site-nav {
   display: flex; align-items: center; gap: var(--space-m);

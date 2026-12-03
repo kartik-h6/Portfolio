@@ -158,7 +158,65 @@ function initScanners() {
    The current-page marker is NOT set here: every page already hardcodes
    aria-current="page" on its own nav link, so the HTML is the single source.
    -------------------------------------------------------------------------- */
+/* --------------------------------------------------------------------------
+   Performance gate — one decision, made before anything paints, about whether
+   the ambient motion layer is allowed to run. Everything decorative in
+   animations.css keys off [data-perf="high"], so a slow device gets the still
+   version with no layout difference at all.
+
+   The signals are checked in order of confidence: an explicit reduced-motion
+   request, then the browser's own admission of a slow update path, then
+   core count and memory, and finally a real half-second of frames. The frame
+   sample is the honest one — hardware hints can lie.
+   -------------------------------------------------------------------------- */
+function initPerf() {
+  const root = document.documentElement;
+
+  const addSunset = () => {
+    if (document.querySelector('.sunset')) return;
+    const layer = document.createElement('div');
+    layer.className = 'sunset';
+    layer.setAttribute('aria-hidden', 'true');
+    document.body.insertBefore(layer, document.body.firstChild);
+  };
+
+  const tooSlow =
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    window.matchMedia('(update: slow)').matches ||
+    (navigator.hardwareConcurrency || 8) <= 4 ||
+    (navigator.deviceMemory || 8) <= 4;
+
+  if (tooSlow) {
+    root.dataset.perf = 'low';
+    addSunset();            // still added, so the DOM is identical either way
+    return;
+  }
+
+  root.dataset.perf = 'high';
+  addSunset();
+
+  // Confirm with real frames — but only once the page has settled. Sampling
+  // immediately measures parsing, layout and font loading, not the animation,
+  // and would downgrade perfectly capable machines. Wait for load plus a beat,
+  // then judge half a second of steady state.
+  const probe = () => {
+    let frames = 0;
+    let start = 0;
+    const sample = (t) => {
+      if (!start) start = t;
+      frames += 1;
+      if (t - start < 500) { requestAnimationFrame(sample); return; }
+      const fps = (frames / (t - start)) * 1000;
+      if (fps < 50) root.dataset.perf = 'low';
+    };
+    requestAnimationFrame(sample);
+  };
+  if (document.readyState === 'complete') setTimeout(probe, 600);
+  else window.addEventListener('load', () => setTimeout(probe, 600), { once: true });
+}
+
 function boot() {
+  initPerf();
   initProgress();
   initCursor();
   initScanners();
