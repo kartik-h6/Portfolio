@@ -3,10 +3,10 @@
 <img src="assets/images/profile/profile.jpg" alt="KARTIK H" width="720" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00c8b4&center=true&vCenter=true&width=760&lines=M.Pharm+(Pharmacy+Practice)+Scholar;Medical+Writing;Clinical+Research;Healthcare+Communication;Digital+Health" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00c8b4&center=true&vCenter=true&width=760&lines=Digital+Health+Product;Clinical+Product+Architecture;AI-Directed+Development;Pharmacy-Trained;M.Pharm+(Pharmacy+Practice)" alt="Typing SVG" />
 </a>
 
-### M.Pharm (Pharmacy Practice) Scholar · RIPER · Medical Writing · Clinical Research · Digital Health
+### Digital Health Product · M.Pharm (Pharmacy Practice) · RIPER, Anantapur
 
 <p align="center">
   <a href="https://portfolio.techstudyhubcore.in/" target="_blank">
@@ -34,6 +34,8 @@
 
 I'm pursuing my **M.Pharm in Pharmacy Practice** at the **Raghavendra Institute of Pharmaceutical Education and Research (RIPER)**, Anantapur (JNTUA) — an **autonomous campus** — and I live in **Koppal, Karnataka**.
 
+I am pharmacy-trained and product-minded. I take a clinical problem and carry it to a working application alone — the data model, the patient and clinician flows, the privacy boundaries, and then the build itself, which I direct with AI rather than write by hand.
+
 My work is driven by one question: **how can healthcare knowledge be communicated, organised and translated into understanding that helps people make better decisions — and ultimately improves health outcomes?**
 
 Healthcare rarely suffers from a lack of information. It suffers from the gap between information and understanding. That observation shapes everything I do — currently building **[PMAS](https://github.com/kartik-h6/PMAS)**, an offline-first telepharmacy platform for rural and remote chronic care, and working on **Digital Setup** as freelance digital infrastructure for local businesses.
@@ -42,6 +44,8 @@ I see technology not as a replacement for healthcare professionals, but as a too
 
 **Areas of interest**
 
+- Digital Health Product & Clinical Product Architecture
+- AI-directed development of patient-facing applications
 - Pharmacy Practice & Clinical Pharmacy
 - Healthcare Communication & Health Literacy
 - Digital Health & Health Informatics
