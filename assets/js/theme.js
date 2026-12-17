@@ -34,11 +34,52 @@ function apply(theme) {
 
 apply(preferred());
 
+/* The wipe: the incoming theme is revealed as a circle expanding from the
+   toggle to the farthest corner of the viewport, so the change reads as coming
+   *from the button* rather than as a page-wide flash.
+
+   Three things must hold before we use it — View Transitions support, no
+   reduced-motion request, and a device the performance gate rated capable.
+   If any fails we just apply the theme, which is what a theme toggle owes the
+   user anyway. */
 document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
   btn.addEventListener('click', () => {
     const next = root.dataset.theme === 'light' ? 'dark' : 'light';
-    localStorage.setItem(STORAGE_KEY, next);
-    apply(next);
+
+    const commit = () => {
+      localStorage.setItem(STORAGE_KEY, next);
+      apply(next);
+    };
+
+    const canWipe =
+      typeof document.startViewTransition === 'function' &&
+      !window.matchMedia('(prefers-reduced-motion: reduce)').matches &&
+      root.dataset.perf === 'high';
+
+    if (!canWipe) { commit(); return; }
+
+    const rect = btn.getBoundingClientRect();
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+    // far enough to cover the viewport from wherever the button sits
+    const radius = Math.hypot(
+      Math.max(x, window.innerWidth - x),
+      Math.max(y, window.innerHeight - y)
+    );
+
+    const transition = document.startViewTransition(commit);
+    transition.ready
+      .then(() => {
+        root.animate(
+          { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+          {
+            duration: 520,
+            easing: 'cubic-bezier(.4, 0, .2, 1)',
+            pseudoElement: '::view-transition-new(root)',
+          }
+        );
+      })
+      .catch(() => {});
   });
 });
 

@@ -97,3 +97,28 @@ html:not([data-reveal-ready]) .reveal { animation: reveal-failsafe 0s 2s forward
   60%  { opacity: .38; }
   to   { opacity: .62; }
 }
+
+
+/* ==========================================================================
+   Theme wipe
+   The incoming theme sits above the outgoing one and is revealed by a circle
+   that JS animates from the toggle's centre. The default cross-fade is switched
+   off, otherwise both run at once and the wipe reads as a muddy dissolve.
+   Browsers without View Transitions never match these selectors and simply
+   swap the theme.
+   ========================================================================== */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) { z-index: 1; }
+::view-transition-new(root) { z-index: 2; }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
+}
