@@ -38,7 +38,7 @@ I am pharmacy-trained and product-minded. I take a clinical problem and carry it
 
 My work is driven by one question: **how can healthcare knowledge be communicated, organised and translated into understanding that helps people make better decisions — and ultimately improves health outcomes?**
 
-Healthcare rarely suffers from a lack of information. It suffers from the gap between information and understanding. That observation shapes everything I do — currently building **[PMAS](https://github.com/kartik-h6/PMAS)**, an offline-first telepharmacy platform for rural and remote chronic care, and working on **Digital Setup** as freelance digital infrastructure for local businesses.
+Healthcare rarely suffers from a lack of information. It suffers from the gap between information and understanding. That observation shapes everything I do — building **[PMAS](https://github.com/kartik-h6/PMAS)**, an offline-first telepharmacy platform for rural and remote chronic care, and working on **Digital Setup** as freelance digital infrastructure for local businesses.
 
 I see technology not as a replacement for healthcare professionals, but as a tool for improving how knowledge is communicated, understood and applied — through visual frameworks, structured learning pathways and AI-assisted systems. As I progress through my M.Pharm, I want to investigate these questions through research, practical projects and collaboration with clinicians, educators and health-technology professionals.
 
@@ -183,7 +183,7 @@ A vernacular, pharmacist-triaged channel for patient-reported adverse drug react
 
 | Repository | What it is |
 |---|---|
-| **[PMAS](https://github.com/kartik-h6/PMAS)** | Pharmacist-led Medication & Adherence Support — an independent telepharmacy build, offline-first, five-language (EN/TE/KN/TA/HI) patient PWA, pharmacist portal and FastAPI backend, for rural and remote chronic care. |
+| **[PMAS](https://github.com/kartik-h6/PMAS)** | Pharmacist-led Medication & Adherence Support — an independent telepharmacy build, offline-first, five-language (EN/TE/KN/TA/HI) patient PWA, pharmacist portal and FastAPI backend, for rural and remote chronic care. **Research prototype, not a deployed product** — cloud services were suspended in December 2026, so the offline demo still runs but sign-in and cloud sync do not. Not in clinical use, and no patient data has been collected. |
 | **[techstudyhubcore-archive](https://github.com/kartik-h6/techstudyhubcore-archive)** | The preserved engineering record of the TechStudyHubCore ecosystem — what it was, what was built, and why the public infrastructure is winding down. |
 | **[e-library](https://github.com/kartik-h6/e-library)** | A semester-wise B.Pharm study library on the PCI 2026 (NEP 2020) syllabus. The earlier standalone CGPA/SGPA calculator repo now resolves here. |
 | **[digital-setup](https://github.com/kartik-h6/digital-setup)** | Freelance digital infrastructure for local businesses — one-time builds on the owner's own domain, instead of recurring software subscriptions. |
