@@ -1,16 +1,12 @@
 <div align="center">
 
-<img src="assets/images/profile/profile.jpg" alt="KARTIK H" width="720" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00c8b4&center=true&vCenter=true&width=760&lines=Digital+Health+Product;Clinical+Product+Architecture;AI-Directed+Development;Pharmacy-Trained;M.Pharm+(Pharmacy+Practice)" alt="Typing SVG" />
+<a href="https://portfolio.techstudyhubcore.in/" target="_blank">
+  <img src="assets/images/readme/hero.svg" width="100%" alt="KARTIK H — Digital Health Product. M.Pharm (Pharmacy Practice). I architect clinical applications and direct AI to build them end to end.">
 </a>
-
-### Digital Health Product · M.Pharm (Pharmacy Practice) · RIPER, Anantapur
 
 <p align="center">
   <a href="https://portfolio.techstudyhubcore.in/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-portfolio.techstudyhubcore.in-00c8b4?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-portfolio.techstudyhubcore.in-22d3ee?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://www.linkedin.com/in/kartik-h6" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-KARTIK%20H-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
@@ -29,6 +25,8 @@
 </div>
 
 ---
+
+<img src="assets/images/readme/title-01-about.svg" width="100%" alt="01 About">
 
 ## 👋 About Me
 
@@ -66,7 +64,11 @@ Two failures I keep running into in healthcare delivery:
 
 ---
 
+<img src="assets/images/readme/title-04-toolkit.svg" width="100%" alt="04 Toolkit">
+
 ## 🛠️ What I Actually Do
+
+<img src="assets/images/readme/toolkit.svg" width="100%" alt="Product: clinical product architecture, data modelling, privacy boundaries. Build: AI-directed development, deterministic prompt design, review loops. Domain: pharmacy practice, evidence synthesis, medical writing.">
 
 ### Clinical & scientific work
 
@@ -155,7 +157,11 @@ Not a footnote. The ability to explain a medicine in the patient's own language 
 
 ---
 
+<img src="assets/images/readme/title-02-work.svg" width="100%" alt="02 Selected work">
+
 ## 🔬 Research & Projects
+
+<a href="https://github.com/kartik-h6/PMAS"><img src="assets/images/readme/project-pmas.svg" width="100%" alt="PMAS — Pharmacist-led Medication and Adherence Support. Offline-first five-language patient PWA, pharmacist portal, FastAPI backend."></a>
 
 **Telepharmacy — Comparative Literature Review (2025)**
 
@@ -203,6 +209,8 @@ A vernacular, pharmacist-triaged channel for patient-reported adverse drug react
 
 ---
 
+<img src="assets/images/readme/title-05-connect.svg" width="100%" alt="05 Connect">
+
 ## 🤝 Connect With Me
 
 Let's talk about clinical communication, vernacular health education, or building patient-facing systems.
@@ -212,7 +220,7 @@ Let's talk about clinical communication, vernacular health education, or buildin
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://portfolio.techstudyhubcore.in/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-00c8b4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-22d3ee?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:kartik.h6822@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
