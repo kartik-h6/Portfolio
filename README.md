@@ -145,6 +145,7 @@ Not a footnote. The ability to explain a medicine in the patient's own language 
 
 ## 📜 Certifications
 
+- **Viksit Bharat Young Leaders Dialogue 2027 — State Championship** — State NSS Cell, Dept. of Youth Empowerment & Sports, Govt. of Karnataka · Ministry of Youth Affairs & Sports, Govt. of India (5 Dec 2026) — [certificate](certificates/vbyld-2027-certificate.pdf) · [deck](certificates/vbyld-2027-deck.pdf)
 - **AI in Pharma: Transforming Life Sciences Through Technology** — LSSSDC · Skill India · NSQF Level 5 (Mar 2026)
 - **Generative AI Mastermind** — Outskill (Dec 2025)
 - **Google AI Essentials** — Google / Coursera
@@ -164,6 +165,10 @@ Not a footnote. The ability to explain a medicine in the patient's own language 
 **Medical writing sample — AI Patient Education Narrative Review**
 
 A narrative review report written during the Junior Medical Writing internship — [read the report](assets/files/AI_Patient_Education_Narrative_Review_Report.docx).
+
+**Viksit Bharat Young Leaders Dialogue 2027 — State Championship presentation (5 Dec 2026)**
+
+*"The Last Mile: From Health Information to Health Outcomes"* — the two-minute round, Technology, Innovation and Future Readiness track, RV College of Engineering, Bengaluru. The thesis: a record is not yet an outcome — India counts the health information it produces, but not whether a patient understood it. Proposed a Kannada medicine card, pharmacist-signed AI explanations, measuring comprehension rather than issue, and validating models on district data before deployment. — [certificate](certificates/vbyld-2027-certificate.pdf) · [deck](certificates/vbyld-2027-deck.pdf)
 
 **Conference presentation — PharmaNEST 3.E, Ooty (2022)**
 
